@@ -1,0 +1,21 @@
+{
+  "name": "javascript-data-structures-algorithms",
+  "version": "1.0.0",
+  "description": "Curso prático de estruturas de dados e algoritmos com JavaScript.",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/arlindow/javascript-data-structures-algorithms.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/arlindow/javascript-data-structures-algorithms/issues"
+  },
+  "homepage": "https://github.com/arlindow/javascript-data-structures-algorithms#readme"
+}
